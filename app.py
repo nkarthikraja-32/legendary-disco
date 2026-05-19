@@ -9,6 +9,7 @@ from functools import wraps
 from flask import Flask, render_template_string, request, session, redirect, url_for
 from flask_socketio import SocketIO, emit
 from datetime import datetime, timedelta
+import os
 
 # --- CONFIGURATION ---
 GITHUB_BOT_URL = "https://raw.githubusercontent.com/nkarthikraja-32/bot/main/bots.txt"
